@@ -104,11 +104,11 @@ class Vigneshwaran:
 <td width="50%" valign="top">
 
 ### 🐧 [Jarvis-Linux: Voice-Driven Desktop Agent](https://github.com/vigneshwaran484/Jarvis-Linux)
-**Python · Ollama · FAISS · psutil · Hyprland**
+**Python · Ollama · Whisper · Piper · FAISS · Hyprland**
 
-ReAct loop over a local LLM (Llama 3.2 via Ollama) that picks from 26 system tools and retries when it names a tool that doesn't exist. Two-tier memory: a 10-turn window plus long-term semantic recall with FAISS over MiniLM embeddings. Live HUD state machine.
+Say "hey Jarvis": an openWakeWord listener hands off to on-device Whisper STT, and a ReAct loop over Qwen3 4B (chosen with a tool-calling benchmark: 27/28 vs Llama 3.2's 26/28) picks from 37 tools, including Hyprland windows over IPC, screen OCR and a calendar. Invalid tool calls go back to the model for a retry. Replies are spoken by Piper; long-term memory is FAISS over MiniLM embeddings.
 
-> LLM and memory run on-device; speech recognition and TTS currently use online services (offline wake word is next).
+> Wake word, speech, LLM and memory run on-device; weather, web search and mail still need the internet.
 
 </td>
 <td width="50%" valign="top">
@@ -136,9 +136,9 @@ Tracks 33 pose landmarks per frame, reduces them to 6 joint angles, and aligns e
 <td width="50%" valign="top">
 
 ### 🚨 [Police Akka: Emergency Platform](https://github.com/vigneshwaran484/police-akka-copy)
-**Flutter · Firebase · Groq · Geolocator**
+**Flutter · Supabase · Firebase Auth · Groq**
 
-Dual-platform safety system (citizen app + police dashboard) with real-time Firebase streams, SOS alerts with live location tracking, and legal guidance from a Groq-hosted LLM.
+Dual-platform safety system (citizen Android app + police web dashboard) on Supabase Realtime, Postgres and Storage, with Firebase OTP login, SOS alerts with live location, and legal guidance from a Groq-hosted LLM.
 
 > Built during my internship at ATRIBS Global Tech
 
@@ -180,8 +180,9 @@ $ cat contributions.log   # Open Source Connect India (OSCI 2026): 17 merged PRs
 [MERGED]  Truxify #16696                   AtomicSwap: enforce 1h-30d lock duration so
                                            senders can't refund before a claim window
 [MERGED]  Truxify #16935                   lazy OpenAI client so the API boots without a key
+[MERGED]  AnthropicBots/hiero-bot-py #151  fair mentor rotation from audit-log counts
+[MERGED]  AnthropicBots/hiero-bot-py #152  revoke access on sync, only from a complete list
 [MERGED]  WorkSphere x11
-[MERGED]  hiero-bot-py #151 #152           fair mentor rotation, access revoke on sync
 
 $ cat ctf.log
 [TOP SCORER]  TUCTF 2026 (team Hackerzz)    38th overall, 24th in university bracket;
@@ -217,7 +218,8 @@ $ cat achievements.log
 [PARTICIPANT]   Vexora'26 - Sathyabama (ACM)
 [PARTICIPANT]   TechnoVerse - St. Joseph's College
 [LEADER]        Technical Lead, college symposium (200+ attendees)
-[CANDIDATE]     Microsoft Learn Student Ambassador (Dec 2026 cycle)
+[SELECTED]      Google Student Ambassador (Gemini) 2026
+[CONTRIBUTOR]   Social Winter of Code (SWoC) Season 7
 ```
 
 ---
@@ -285,9 +287,10 @@ $ cat achievements.log
     ATRIBS Global Technology Solutions
     Jun – Jul 2025  |  Dec 2025 – Jan 2026
 
-    ► Built "Police Akka", a citizen SOS app + police dashboard
-    ► Presented the architecture to Rockwell Automation mentors
-    ► Industrial visit: IIT Madras Research Park (ICCW)
+    ► Term 2: built "Police Akka", a citizen SOS app + police dashboard,
+      and presented its architecture to industry mentors
+    ► Term 1: Industry 4.0 training, industrial visits to ICCW (IIT Madras
+      Research Park) and PETC
     ► Selected for a second internship term based on performance
 ```
 
