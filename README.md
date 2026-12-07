@@ -173,7 +173,7 @@ ML-based detection for text, images, videos and URLs, with confidence scores and
 ## `security_and_open_source[]`
 
 ```text
-$ cat contributions.log   # Open Source Connect India (OSCG 2026): 15 merged PRs
+$ cat contributions.log   # Open Source Connect India (OSCG 2026): 17 merged PRs
 [MERGED]  AnthropicBots/hiero-bot-py #140  bounded GitHub API calls: capped pagination,
                                            max 5 concurrent fetches, 5-min stats cache
 [MERGED]  AnthropicBots/hiero-bot-py #150  count a just-merged PR despite search-index lag
@@ -181,15 +181,17 @@ $ cat contributions.log   # Open Source Connect India (OSCG 2026): 15 merged PRs
                                            senders can't refund before a claim window
 [MERGED]  Truxify #16935                   lazy OpenAI client so the API boots without a key
 [MERGED]  WorkSphere x11
-[OPEN]    hiero-bot-py #151 #152           fair mentor rotation, access revoke on sync
+[MERGED]  hiero-bot-py #151 #152           fair mentor rotation, access revoke on sync
 
 $ cat ctf.log
+[TOP SCORER]  TUCTF 2026 (team Hackerzz)    38th overall, 24th in university bracket;
+                                            905/1175 of team points as $H4D0WKH4N
 [FULL CLEAR]  Flag Hunt 2026 (team CYBORK)  solved the web set: JWT, localStorage
                                             tampering, SQL-injection auth bypass
 [WRITEUPS]    OverTheWire Bandit 0-20       ssh, encodings, nc/openssl, nmap, SUID
 
 $ cat practice.log
-LeetCode   240 solved (144 E / 80 M / 16 H)   contest rating 1,614 (top 22.6%)
+LeetCode   312 solved (158 E / 123 M / 31 H)  contest rating 1,730 (top 12.1%)
 SkillRack  2,169 programs solved
 ```
 
@@ -207,6 +209,7 @@ $ cat achievements.log
 [🥉 3rd]        Robotics Club Competition
 [🥉 3rd]        Software Hackathon Club
 [4th]           Codeathon - CIT College
+[WAITLIST]      ICPC 2026 Asia Chennai Regional Preliminary - team Glitcherz (3 solved)
 [SHORTLISTED]   Unisys Innovation Program (UIP 17) - abstract round
 [NATIONAL]      Srinivasa Ramanujan Mathematical Competition
 [PARTICIPANT]   Hack to the Future - SRM / Easwari Engineering College
