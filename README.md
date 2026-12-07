@@ -173,7 +173,7 @@ ML-based detection for text, images, videos and URLs, with confidence scores and
 ## `security_and_open_source[]`
 
 ```text
-$ cat contributions.log   # Open Source Connect India (OSCG 2026): 17 merged PRs
+$ cat contributions.log   # Open Source Connect India (OSCI 2026): 17 merged PRs
 [MERGED]  AnthropicBots/hiero-bot-py #140  bounded GitHub API calls: capped pagination,
                                            max 5 concurrent fetches, 5-min stats cache
 [MERGED]  AnthropicBots/hiero-bot-py #150  count a just-merged PR despite search-index lag
