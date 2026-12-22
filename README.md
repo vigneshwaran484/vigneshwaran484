@@ -187,13 +187,15 @@ $ cat contributions.log   # Open Source Connect India (OSCI 2026): 17 merged PRs
 $ cat ctf.log
 [TOP SCORER]  TUCTF 2026 (team Hackerzz)    38th overall, 24th in university bracket;
                                             905/1175 of team points as $H4D0WKH4N
+[SOLO]        Pointer Overflow CTF 2026     48/69 solved, bracket rank #112
+[QUALIFIERS]  L3m0n CTF 2026 (CYBORG_404)   245th of 546; 580/1397 of team points
 [FULL CLEAR]  Flag Hunt 2026 (team CYBORK)  solved the web set: JWT, localStorage
                                             tampering, SQL-injection auth bypass
 [WRITEUPS]    OverTheWire Bandit 0-20       ssh, encodings, nc/openssl, nmap, SUID
 
 $ cat practice.log
-LeetCode   312 solved (158 E / 123 M / 31 H)  contest rating 1,730 (top 12.1%)
-SkillRack  2,169 programs solved
+LeetCode   346 solved (162 E / 145 M / 39 H)  contest rating 1,828 (top 7.4%)
+SkillRack  2,172 programs solved
 ```
 
 📚 Writeups: [Cyber-Security](https://github.com/vigneshwaran484/Cyber-Security) · [Bandit](https://github.com/vigneshwaran484/bandit)
