@@ -173,7 +173,10 @@ ML-based detection for text, images, videos and URLs, with confidence scores and
 ## `security_and_open_source[]`
 
 ```text
-$ cat contributions.log   # 18 merged PRs: 17 via Open Source Connect India (OSCI 2026), 1 independent
+$ cat contributions.log   # 20 merged PRs: 17 via Open Source Connect India (OSCI 2026), 3 independent
+[MERGED]  ersinkoc/phonebox #2294          Linux trackpad gestures: 3/4-finger swipes, spread
+                                           and pinch replayed on a virtual uinput touchpad
+[MERGED]  ersinkoc/phonebox #2284          docs: Trackpad works on Wayland via ydotool 1.x
 [MERGED]  ersinkoc/phonebox #2258          Hyprland support for the Screen Off key: old and
                                            Lua (0.57+) hyprctl dispatch, with tests; v0.13.0
 [MERGED]  AnthropicBots/hiero-bot-py #140  bounded GitHub API calls: capped pagination,
