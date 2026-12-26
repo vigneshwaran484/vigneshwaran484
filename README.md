@@ -245,8 +245,8 @@ $ cat achievements.log
 
 <br/>
 
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=vigneshwaran484&show_icons=true&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub stats for vigneshwaran484" />
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vigneshwaran484&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&disable_animations=true" alt="Most used languages for vigneshwaran484" />
+<img height="180" src="./profile/stats.svg" alt="GitHub stats for vigneshwaran484" />
+<img height="180" src="./profile/top-langs.svg" alt="Most used languages for vigneshwaran484" />
 
 </div>
 
